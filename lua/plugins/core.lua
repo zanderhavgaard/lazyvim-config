@@ -103,6 +103,17 @@ return {
     },
   },
 
+  -- enable inline git blame at the end of the cursor line
+  {
+    "lewis6991/gitsigns.nvim",
+    opts = {
+      current_line_blame = true,
+      current_line_blame_opts = {
+        delay = 200, -- ms before the blame appears (default 1000)
+      },
+    },
+  },
+
   -- show hidden files in snacks picker/explorer
   -- (the explorer also shows gitignored files)
   {
