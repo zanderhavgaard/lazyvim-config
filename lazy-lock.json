@@ -1,6 +1,6 @@
 {
   "LazyVim": { "branch": "main", "commit": "3160cd5e6ad979e7da9130e5b96e32e25ace771b" },
-  "SchemaStore.nvim": { "branch": "main", "commit": "eb6efc4aadfc276e3f0bcef5fec1f8ddacc91b4d" },
+  "SchemaStore.nvim": { "branch": "main", "commit": "c0d0c784f2be152608edd9ce14d0a5142f0f2891" },
   "astrotheme": { "branch": "main", "commit": "f57fdd3eaeaac5572e60325f2b78ee75676a11fd" },
   "auto-save.nvim": { "branch": "main", "commit": "141e5b4cb5df51e659fc039e25d227360f4dffcd" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
@@ -56,7 +56,7 @@
   "onedark.nvim": { "branch": "master", "commit": "b011f0eb58f2ffb2d84dc10017e28f3adf6db5a3" },
   "persistence.nvim": { "branch": "main", "commit": "b20b2a7887bd39c1a356980b45e03250f3dce49c" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
-  "render-markdown.nvim": { "branch": "main", "commit": "d0eec75532054052517b493f70d9e804fb40a35c" },
+  "render-markdown.nvim": { "branch": "main", "commit": "980585a14875971b375d7736e1ac35152834fce0" },
   "rustaceanvim": { "branch": "main", "commit": "ce7e59ad0f7b549cf92560a732e84c7ce7207bfb" },
   "snacks.nvim": { "branch": "main", "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04" },
   "todo-comments.nvim": { "branch": "main", "commit": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668" },
