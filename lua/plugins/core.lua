@@ -27,6 +27,9 @@ return {
       highlights = {
         -- default comments can be hard to read ... use a different color
         ["@comment"] = { fg = "#6A9FB5" },
+        ["@comment.documentation"] = { fg = "#6A9FB5" },
+        -- LSP semantic tokens take priority over treesitter, so they need the override too
+        ["@lsp.type.comment"] = { link = "@comment" },
       },
     },
   },
