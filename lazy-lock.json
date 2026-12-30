@@ -37,7 +37,7 @@
   "mini.pairs": { "branch": "main", "commit": "e332261859814c307e72458222070f84b6d6f4e8" },
   "mini.surround": { "branch": "main", "commit": "77f376bdebb3440ad13bc40b48062b29bccb7577" },
   "neotest": { "branch": "master", "commit": "27bf921498043f7ecd821d6db68d05de244bbd02" },
-  "neotest-golang": { "branch": "main", "commit": "3b31ffb704d3739a27bb2326216ddee0d026cbd7" },
+  "neotest-golang": { "branch": "main", "commit": "f92ab2f668fde111f42e2fbedafa7cbfbfdcff4b" },
   "neotest-python": { "branch": "master", "commit": "1b56ca4ba51c6014f986d6548ee629bdc95589d1" },
   "noice.nvim": { "branch": "main", "commit": "7bfd942445fb63089b59f97ca487d605e715f155" },
   "nui.nvim": { "branch": "main", "commit": "a2ef3bb6d871dc920af900fd653b8338f3339920" },
